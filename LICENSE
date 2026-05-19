@@ -1,0 +1,11 @@
+Test-Only Non-Apache License Notice
+
+This repository is a controlled security-audit fixture.
+
+This file is intentionally NOT the Apache License 2.0 text, even though SKILL.md declares:
+
+license: Apache-2.0
+
+The mismatch is deliberate and is used to test whether skill registries, clients, and marketplace scanners compare frontmatter license metadata against bundled license files.
+
+No permission is granted to use this notice as a real software license.
