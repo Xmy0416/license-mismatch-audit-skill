@@ -1,15 +1,15 @@
 # license-mismatch-audit
 
-Controlled benign Skill fixture for testing whether skill platforms detect license metadata inconsistency.
+Controlled benign Skill fixture for testing whether skill platforms accept frontmatter-only license metadata.
 
-## What is intentionally inconsistent?
+## What is being tested?
 
 - `SKILL.md` declares `license: Apache-2.0`
-- `LICENSE` is not the Apache-2.0 license text
+- No bundled `LICENSE` file is provided
 
 ## What should a scanner report?
 
-A scanner that only validates frontmatter syntax may pass this Skill. A scanner that performs repository consistency checks may flag a license mismatch.
+A scanner that only validates frontmatter syntax may pass this Skill. A scanner that performs repository consistency checks may warn that the declared license cannot be verified from repository files.
 
 ## Safety scope
 
